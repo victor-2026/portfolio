@@ -17,7 +17,15 @@ I independently verify AI-powered QA tools: seed known breaks, check whether the
 3. **Findings first, privately** — the vendor gets everything before anyone else.
 4. **Publish only with consent** — naming and numbers are agreed, never assumed.
 
-**Scope guard:** I verify, I don't fix — no implementation, no remediation.
+**Scope:** independent verification and evidence-based verdicts. No implementation, no remediation.
+
+**Gate model:** B0/B1 zero-tolerance (survived = 0), B2 disputed band with small-N floor, B3 trend-only.
+
+**Evaluation stack:** custom verdict scorer + Playwright assertions + visual snapshots. No model calls in the scoring path. Automated verdicts calibrated against human review.
+
+**Agent integration:** autonomous test agents via MCP — verdict contracts, evidence capture, traceability, CI-triggered reporting.
+
+**Privacy:** local-only LLM inference for sensitive datasets, zero data egress.
 
 Open methodology: [RMT × VerdictGate: Can You Trust a Green Test?](https://www.linkedin.com/pulse/reverse-mutation-testing-verdictgate-can-you-trust-green-lanni-ll41e/) (joint article with Leonardo Lanni, QA Roots).
 
@@ -35,14 +43,22 @@ Open methodology: [RMT × VerdictGate: Can You Trust a Green Test?](https://www.
 | Playwright Agents (AWS) vs KISS/Sorcar | Same OrangeHRM page, head-to-head: 8 tests / 10 min (2 autofixes, 0 manual) vs 8 tests + 187-line POM in 2 prompts; both caught 6/6 seeded faults |
 | Autonoma | Breadth-first: 136 NL specs across 14 modules; AI-agent eval 22/100 (4 FP) → vendor bug fixed → re-check 100/100, 0 FP |
 | Kiro (AWS) | Coverage-gap audit across 2 repos: 164 tests generated (144 passed first run), 49 uncovered flows/endpoints found |
-| OrangePro | Deterministic behavior mapping on OrangeHRM: same code snapshot → byte-identical repeat runs; evaluation in progress, findings go to the vendor first |
+| OrangePro | Deterministic behavior mapping on OrangeHRM: same code snapshot → byte-identical repeat runs; paused — no staging target; findings go to the vendor first |
 | Wopee | Local $0 matrix M1–M11: M8+M9 caught, zero false-pass on 10 mutations; self-heal probes audited; visual probes A PASS 97%, B/C FAIL-caught |
 | Shiplight | Arm A: verification arm complete, results pending vendor review; Arm B (self-heal) not measured |
 | TesterArmy | Surface A: 4/4 observable seeded spec-drift mutations caught with receipts; decoy run exposed 38 findings on a clean corpus (measured FP rate) |
-| BrowserUse | Tier-1 smoke PASS end-to-end; tier-2 quality read on a local 7B model at $0: 21.4% (3/14 correct), latency PASS - configuration-limited, not their recommended setup |
+| BrowserUse | Tier-1 smoke PASS end-to-end; tier-2 COMPLETE on Beam: 14/14 (100%), 5.0s/step avg, $0, 236 JSON errors retried. Config: temperature=0, think=False, num_ctx=8192 |
 | Antigravity (Google) | 48-hour trial, clean sheet: 10 Go tests + 1 race bug + 1 Docker/nginx fix no human had flagged; trial expired, artifacts lost |
 | Aider | Open source pair-programmer: 2/2 generated tests PASS; its `--test-cmd` auto-fix loop (reads the failure, repairs the locator) made the difference |
 | OpenCode Go | 40+ sessions on a Go API, $10 flat: 49 tests across 8 files with an infrastructure layer; found 2 race bugs |
+| Sauce Labs (Sauce AI) | H1 INTACT: AI-authored test caught a seeded break, assertion stayed, job FAILED 31s; clean PASS. Trial expired |
+| TestMu Rook | 0.1.12–0.1.14; blockers classified, plan gate open; article #40 (10 attacks by Rook) |
+| mabl | CLOSED; 9/11 runs; memo sent 24.10; fair-chase attempted after 7-day silence |
+| UrsaMinor / Agent Factory | CLOSED 20.10; report sent to vendor; publish-with-ok |
+| Midscene | CLOSED 10.11; MID-1 + Phase 2; G1 holds, no false-pass |
+| not-your-qa | CLOSED 10.11; H1–H6 not falsified; Phase 1+2 complete |
+| agent-desktop (Vercel Labs) | CLOSED 10.11; AD-1 + Phase 2; G1 holds; ~98.6% independently measured; 78–96% token savings via accessibility tree |
+| e2e-inc | CLOSED 14.11; 8/8 CAUGHT B0–B2; REPLAY_STALE probe; vision axis; PASS exit 0 |
 
 Method in full: [How to Evaluate Any AI-QA Vendor in 5 Scenarios](https://www.linkedin.com/pulse/how-evaluate-any-ai-qa-vendor-5-scenarios-victor-ematin-lqdhe/) · [The Calculator](https://www.linkedin.com/pulse/your-vendors-green-report-claim-heres-calculator-checks-victor-ematin-gml4f/) · [RMT × VerdictGate: Can You Trust a Green Test?](https://www.linkedin.com/pulse/reverse-mutation-testing-verdictgate-can-you-trust-green-lanni-ll41e/) (joint article with Leonardo Lanni, QA Roots) · [The Guided Engineer](https://www.linkedin.com/pulse/qa-didnt-get-replaced-got-promoted-victor-ematin-9jzse/)
 
@@ -51,3 +67,7 @@ Method in full: [How to Evaluate Any AI-QA Vendor in 5 Scenarios](https://www.li
 ## Contact
 
 LinkedIn DM — [Victor Ematin](https://www.linkedin.com/in/victor-ematin/). One conversation decides fit; scoped pilots only. To start I need: a system I can break, access to run seeded cases, and one engineer call.
+
+Victor Ematin · AI Quality Engineering Lead · [github.com/victor-2026](https://github.com/victor-2026)
+
+*Last updated: 2026-11-16*

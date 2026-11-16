@@ -23,8 +23,8 @@ title: QA/Test Lead Portfolio
 | CI/CD Pass Rate | 94% | From 78% — zero false positives |
 | API Coverage | 94% | 49/52 endpoints, contract + schema validated |
 | Mutation Resilience | 34/34 caught | 0% CFR — no mutant escapes |
-| AI Tools Evaluated | 23 | Executed with evidence — full track record on [Practice →](/practice/) |
-| Articles Published | 20+ | 82K peak impressions, 6K+ followers |
+| AI Tools Evaluated | 24 | Executed with evidence — full track record on [Practice →](/practice/) |
+| Articles Published | 30+ | 82K peak impressions, 6K+ followers |
 | Budget | $0 | Entire pipeline — tools, infra, reporting |
 
 ---
