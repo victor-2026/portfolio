@@ -45,9 +45,9 @@ Open methodology: [RMT × VerdictGate: Can You Trust a Green Test?](https://www.
 | Playwright Agents (AWS) vs KISS/Sorcar | Same OrangeHRM page, head-to-head: 8 tests / 10 min (2 autofixes, 0 manual) vs 8 tests + 187-line POM in 2 prompts; both caught 6/6 seeded faults |
 | Autonoma | Breadth-first: 136 NL specs across 14 modules; AI-agent eval 22/100 (4 FP) → vendor bug fixed → re-check 100/100, 0 FP |
 | Kiro (AWS) | Coverage-gap audit across 2 repos: 164 tests generated (144 passed first run), 49 uncovered flows/endpoints found |
-| OrangePro | Deterministic behavior mapping on OrangeHRM: same code snapshot → byte-identical repeat runs; paused — no staging target; findings go to the vendor first |
-| Wopee | Local $0 matrix M1–M11: M8+M9 caught, zero false-pass on 10 mutations; self-heal probes audited; visual probes A PASS 97%, B/C FAIL-caught |
-| Shiplight | Arm A: verification arm complete, results pending vendor review; Arm B (self-heal) not measured |
+| OrangePro | Behavior mapping on OrangeHRM (deterministic repeat runs); second study on OrangePro 0.2.61 vs a public Express repo: 3/3 cells caught (same fault also caught on 4 Node versions), held control kept out of caught/missed counts (Dec 2026 post) |
+| Wopee | Local $0 matrix M1-M11: M8+M9 caught, zero false-pass on 10 mutations; self-heal and visual probes audited (A PASS 97%, B/C FAIL-caught). Session 2: 8 seeded mutations — 1 excluded, 1 unexercised, 6 gradable, 4 caught, 2 survived and declared (honest-PASS analysis) |
+| Shiplight | Hand-authored YAML suite vs local sandbox: baseline 4/4 green; 11-row mutation matrix — duplicate testid, attribute drift and target swap all FAIL, wrong-password and lost-post defects CAUGHT, deleted element PARTIAL (3 pass / 2 fail), zero false-pass (Dec 2026 post); self-heal arm not measured |
 | TesterArmy | Surface A: 4/4 observable seeded spec-drift mutations caught with receipts; decoy run exposed 38 findings on a clean corpus (measured FP rate) |
 | BrowserUse | Tier-1 smoke PASS end-to-end; tier-2 COMPLETE on Beam: 14/14 (100%), 5.0s/step avg, $0, 236 JSON errors retried. Config: temperature=0, think=False, num_ctx=8192 |
 | Antigravity (Google) | 48-hour trial, clean sheet: 10 Go tests + 1 race bug + 1 Docker/nginx fix no human had flagged; trial expired, artifacts lost |

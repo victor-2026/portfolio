@@ -5,7 +5,7 @@ title: "Project: Independent Consulting — AI Quality Engineering"
 # Project: Independent Consulting — AI Quality Engineering
 
 **Type:** Independent practice — research, pilots, published content
-**Duration:** Jan 2026 — Present (8+ months)
+**Duration:** Jan 2026 — Present
 **Status:** Active
 
 **Executive summary:** Independent consulting practice focused on verification quality for AI-generated code and tests. Designed and executed pilot evaluations across 28 pilot engagements (grouped rows count as one engagement; see the Practice track record), developed per-risk-tier attestation framework, published 30+ articles, and built a methodology that closes the gap between AI productivity claims and actual quality outcomes.
