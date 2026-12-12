@@ -19,12 +19,12 @@ title: QA/Test Lead Portfolio
 
 | Metric | Number | What It Means |
 |--------|--------|---------------|
-| Tests | 600+ | Across 2 production-like systems, 5 testing layers |
+| Tests | 805 | Static test() declarations at repo HEADs (555 Buzzhive + 250 OrangeHRM), counted 12.12.2026; 5 testing layers |
 | CI/CD Pass Rate | 94% | From 78% — zero false positives |
 | API Coverage | 94% | 49/52 endpoints, contract + schema validated |
 | Mutation Resilience | 34/34 caught | 0% CFR — no mutant escapes |
-| AI Tools Evaluated | 24 | Executed with evidence — full track record on [Practice →](/practice/) |
-| Articles Published | 30+ | 82K peak impressions, 6K+ followers |
+| AI Pilots Executed | 28 | Pilot engagements with evidence (grouped rows = one engagement) — full track record on [Practice →](/practice/) |
+| Articles Published | 30+ | Best single post: 83,141 impressions (6 Jul 2026, performance log) |
 | Budget | $0 | Entire pipeline — tools, infra, reporting |
 
 ---
@@ -48,7 +48,8 @@ Three things every project gets:
 - [Buzzhive Case Study →](projects/buzzhive)
 - [OrangeHRM Case Study →](projects/orangehrm)
 - [LinkedIn Performance Analyzer →](projects/linkedin-analyzer)
-- [AI Tool Benchmarks →](leadership/ai-tools-eval)
+- [AI Tool Track Record →](practice)
+- [VerdictGate Calculator (public, MIT) →](https://github.com/victor-2026/verdictgate)
 - [Independent Consulting — AI QE →](projects/independent-consulting)
 - [Resume →](https://www.linkedin.com/in/victor-ematin/)
 

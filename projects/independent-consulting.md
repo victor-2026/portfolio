@@ -8,7 +8,7 @@ title: "Project: Independent Consulting — AI Quality Engineering"
 **Duration:** Jan 2026 — Present (8+ months)
 **Status:** Active
 
-**Executive summary:** Independent consulting practice focused on verification quality for AI-generated code and tests. Designed and executed pilot evaluations across 23 AI testing and coding-agent tools, developed per-risk-tier attestation framework, published 20+ articles (82K peak impressions), and built a methodology that closes the gap between AI productivity claims and actual quality outcomes.
+**Executive summary:** Independent consulting practice focused on verification quality for AI-generated code and tests. Designed and executed pilot evaluations across 28 pilot engagements (grouped rows count as one engagement; see the Practice track record), developed per-risk-tier attestation framework, published 30+ articles, and built a methodology that closes the gap between AI productivity claims and actual quality outcomes.
 
 ---
 
@@ -48,10 +48,8 @@ Four risk tiers with different sensitivity thresholds:
 
 ### Published Research
 
-- 20+ LinkedIn articles on AI testing and verification
-- Peak: 82,520 impressions (3 tools, 1 app)
-- Viral: 23,449 impressions (7 AI agents)
-- 6,000+ followers
+- 30+ LinkedIn articles on AI testing and verification
+- Best single post: 83,141 impressions ("3 AI Test Tools on Same OrangeHRM App", 6 Jul 2026)
 - Core themes: verification gap, agent reliability, boundary quality ownership
 
 ---
@@ -60,12 +58,9 @@ Four risk tiers with different sensitivity thresholds:
 
 | Metric | Number | What It Means |
 |--------|--------|---------------|
-| Articles Published | 20+ | On AI testing, verification, quality engineering |
-| Peak Impressions | 82,520 | Single post (3 AI test tools, 1 app) |
-| Viral Posts | 2 | 23K and 20K+ impressions |
-| Followers | 6,000+ | LinkedIn audience |
-| Tools Evaluated | 23 | Executed with verdicts — full track record on the Practice page |
-| Framework | v0.3 | Per-risk-tier attestation (B0-B3) |
+| Articles Published | 30+ | On AI testing, verification, quality engineering |
+| AI Pilots Executed | 28 | Engagements executed with verdicts (grouped rows = one engagement) — full track record on the Practice page |
+| Framework | v0.6.1 scorer | Per-risk-tier attestation (B0-B3); public calculator: [VerdictGate](https://github.com/victor-2026/verdictgate) (schema 0.6) |
 
 ---
 

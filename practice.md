@@ -23,11 +23,13 @@ I independently verify AI-powered QA tools: seed known breaks, check whether the
 
 **Evaluation stack:** custom verdict scorer + Playwright assertions + visual snapshots. No model calls in the scoring path. Automated verdicts calibrated against human review.
 
+**Pre-adoption screening:** every tool is scored on 4 axes before any pilot verdict — cost per passing test, correctness (generated tests that compile and pass), reliability (same input across 3 runs), maintenance cost (fix AI output vs write manually). Fail conditions are fixed before running.
+
 **Agent integration:** autonomous test agents via MCP — verdict contracts, evidence capture, traceability, CI-triggered reporting.
 
 **Privacy:** local-only LLM inference for sensitive datasets, zero data egress.
 
-Open methodology: [RMT × VerdictGate: Can You Trust a Green Test?](https://www.linkedin.com/pulse/reverse-mutation-testing-verdictgate-can-you-trust-green-lanni-ll41e/) (joint article with Leonardo Lanni, QA Roots).
+Open methodology: [RMT × VerdictGate: Can You Trust a Green Test?](https://www.linkedin.com/pulse/reverse-mutation-testing-verdictgate-can-you-trust-green-lanni-ll41e/) (joint article with Leonardo Lanni, QA Roots). Calculator: [VerdictGate — public, MIT](https://github.com/victor-2026/verdictgate) (per-risk-tier verdicts from recorded mutation results; deterministic, no code execution).
 
 ---
 
@@ -59,8 +61,14 @@ Open methodology: [RMT × VerdictGate: Can You Trust a Green Test?](https://www.
 | not-your-qa | CLOSED 10.11; H1–H6 not falsified; Phase 1+2 complete |
 | agent-desktop (Vercel Labs) | CLOSED 10.11; AD-1 + Phase 2; G1 holds; ~98.6% independently measured; 78–96% token savings via accessibility tree |
 | e2e-inc | CLOSED 14.11; 8/8 CAUGHT B0–B2; REPLAY_STALE probe; vision axis; PASS exit 0 |
+| Cline | VS Code agent (OSS), API-only: limited by file-size cap — evaluated, not adopted for QA generation |
+| Continue.dev | VS Code extension, API-only: weak QA output — dropped |
+| Devin | Autonomous web agent: 7 tests generated, 0 green runs, blind on selectors — not adopted |
+| Webwright (MS) | Research-grade agent: $2.37/test — for exploration and benchmarking, not production |
 
-Method in full: [How to Evaluate Any AI-QA Vendor in 5 Scenarios](https://www.linkedin.com/pulse/how-evaluate-any-ai-qa-vendor-5-scenarios-victor-ematin-lqdhe/) · [The Calculator](https://www.linkedin.com/pulse/your-vendors-green-report-claim-heres-calculator-checks-victor-ematin-gml4f/) · [RMT × VerdictGate: Can You Trust a Green Test?](https://www.linkedin.com/pulse/reverse-mutation-testing-verdictgate-can-you-trust-green-lanni-ll41e/) (joint article with Leonardo Lanni, QA Roots) · [The Guided Engineer](https://www.linkedin.com/pulse/qa-didnt-get-replaced-got-promoted-victor-ematin-9jzse/)
+*Count: 28 pilot engagements (rows above; grouped multi-tool rows count as one engagement as run). Distinct named tools: 31.*
+
+Method in full: [How to Evaluate Any AI-QA Vendor in 5 Scenarios](https://www.linkedin.com/pulse/how-evaluate-any-ai-qa-vendor-5-scenarios-victor-ematin-lqdhe/) · [The Calculator](https://www.linkedin.com/pulse/your-vendors-green-report-claim-heres-calculator-checks-victor-ematin-gml4f/) · [RMT × VerdictGate: Can You Trust a Green Test?](https://www.linkedin.com/pulse/reverse-mutation-testing-verdictgate-can-you-trust-green-lanni-ll41e/) (joint article with Leonardo Lanni, QA Roots) · [The Guided Engineer](https://www.linkedin.com/pulse/qa-didnt-get-replaced-got-promoted-victor-ematin-9jzse/) · [KISS vs Autonoma experiment](https://www.linkedin.com/pulse/one-agent-discovered-13-modules-other-wrote-working-code-ematin-651ze/)
 
 ---
 
@@ -70,4 +78,4 @@ LinkedIn DM — [Victor Ematin](https://www.linkedin.com/in/victor-ematin/). One
 
 Victor Ematin · AI Quality Engineering Lead · [github.com/victor-2026](https://github.com/victor-2026)
 
-*Last updated: 2026-11-16*
+*Last updated: 2026-12-12*

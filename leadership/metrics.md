@@ -50,9 +50,11 @@ Weighted metric system for comparing QA maturity across projects:
 
 | Metric | Buzzhive | OrangeHRM |
 |--------|----------|-----------|
-| Tests | 330 | 200+ |
+| Tests | 555 | 250 |
 | API Coverage | 94% (49/52) | Mapped |
 | CFR | 0% (34/34 caught) | In progress |
 | Pass Rate | 94% | 100% (smoke) |
 | CI Workflows | 5 | 4 |
 | Budget | $0 | $0 |
+
+*Test counts: static test()/it() declarations in spec files at public repo HEADs (qa-automation-playwright: 555 in 70 files; orangehrm-demo: 250 in 30 files), counted 12.12.2026.*
