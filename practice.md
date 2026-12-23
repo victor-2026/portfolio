@@ -52,9 +52,8 @@ Open methodology: [RMT × VerdictGate: Can You Trust a Green Test?](https://www.
 | BrowserUse | Tier-1 smoke PASS end-to-end; tier-2 COMPLETE on Beam: 14/14 (100%), 5.0s/step avg, $0, 236 JSON errors retried. Config: temperature=0, think=False, num_ctx=8192 |
 | Antigravity (Google) | 48-hour trial, clean sheet: 10 Go tests + 1 race bug + 1 Docker/nginx fix no human had flagged; trial expired, artifacts lost |
 | Aider | Open source pair-programmer: 2/2 generated tests PASS; its `--test-cmd` auto-fix loop (reads the failure, repairs the locator) made the difference |
-| OpenCode Go | 40+ sessions on a Go API, $10 flat: 49 tests across 8 files with an infrastructure layer; found 2 race bugs |
-| Sauce Labs (Sauce AI) | H1 INTACT: AI-authored test caught a seeded break, assertion stayed, job FAILED 31s; clean PASS. Trial expired |
-| TestMu Rook | 0.1.12–0.1.14; blockers classified, plan gate open; article #40 (10 attacks by Rook) |
+| Sauce Labs (Sauce AI) | H1 not falsified at verdict level (single run per probe); control PASS established by a repeat run; two seeded breaks, one with a full run record, one screenshot-only. Trial expired |
+| TestMu Rook | 0.2.0; judge verdict refused as ungrounded (recorded), no product verdict |
 | mabl | CLOSED; 9/11 runs; memo sent 24.10; fair-chase attempted after 7-day silence |
 | UrsaMinor / Agent Factory | CLOSED 20.10; report sent to vendor; publish-with-ok |
 | Midscene | CLOSED 10.11; MID-1 + Phase 2; G1 holds, no false-pass |
@@ -67,6 +66,21 @@ Open methodology: [RMT × VerdictGate: Can You Trust a Green Test?](https://www.
 | Webwright (MS) | Research-grade agent: $2.37/test — for exploration and benchmarking, not production |
 
 *Count: 28 pilot engagements (rows above; grouped multi-tool rows count as one engagement as run). Distinct named tools: 31.*
+
+## Agents used as tools
+
+Not vendor evaluations - agents that wrote or ran tests during the work:
+
+| Agent | What it did |
+| --- | --- |
+| OpenCode Go | 40+ sessions on a Go API, $10 flat: 49 tests across 8 files with an infrastructure layer; found 2 race bugs |
+
+## In progress (no verdict yet)
+
+| Line | Status |
+| --- | --- |
+| QA Wolf | Candidate / companion. No GO, no runs, 0 credits |
+| TestSigma | Company dossier only - not piloted |
 
 Method in full: [How to Evaluate Any AI-QA Vendor in 5 Scenarios](https://www.linkedin.com/pulse/how-evaluate-any-ai-qa-vendor-5-scenarios-victor-ematin-lqdhe/) · [The Calculator](https://www.linkedin.com/pulse/your-vendors-green-report-claim-heres-calculator-checks-victor-ematin-gml4f/) · [RMT × VerdictGate: Can You Trust a Green Test?](https://www.linkedin.com/pulse/reverse-mutation-testing-verdictgate-can-you-trust-green-lanni-ll41e/) (joint article with Leonardo Lanni, QA Roots) · [The Guided Engineer](https://www.linkedin.com/pulse/qa-didnt-get-replaced-got-promoted-victor-ematin-9jzse/) · [KISS vs Autonoma experiment](https://www.linkedin.com/pulse/one-agent-discovered-13-modules-other-wrote-working-code-ematin-651ze/)
 
